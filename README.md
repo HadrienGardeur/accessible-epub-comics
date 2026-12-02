@@ -27,6 +27,9 @@ This is entirely achieved using techniques that are supported in EPUB 3.4:
 
 ## Level 1
 
+> [!NOTE]  
+> Examples for level 1 are built on top of new features that are not currently part of the EPUB 3.4 specification. Because of this, they currently fail EPUBCheck and return a number of errors related to the new properties that they use.
+
 With this level, we're trying to bridge the gap between level 0 and EAA compliance:
 
 > Presenting in fonts of adequate size and suitable shape, taking into account foreseeable conditions of use and using sufficient contrast, as well as adjustable spacing between letters, lines and paragraphs
@@ -38,7 +41,7 @@ To meet the requirements of dyslexic and some low-vision users, we would ideally
 * Display text alongside the visual
 * Anchor this text to a specific fragment of the visual
 
-EPUB 3.4 does not provide the mean to anchor text to a region of an image or a fixed layout resource in general, but [it leaves the door open to use additional fragments in SMIL](https://w3c.github.io/epub-specs/epub34/authoring/#sec-media-overlays-fragids:~:text=Other%20fragment%20identifier%20schemes%20MAY%20be%20used%20but%20reading%20systems%20might%20not%20support%20such%20identifiers.).
+EPUB 3.4 does not provide the means to anchor text to a region of an image or a fixed layout resource in general, but [it leaves the door open to use additional fragments in SMIL](https://w3c.github.io/epub-specs/epub34/authoring/#sec-media-overlays-fragids:~:text=Other%20fragment%20identifier%20schemes%20MAY%20be%20used%20but%20reading%20systems%20might%20not%20support%20such%20identifiers.).
 
 Level 1 relies on [a spatial dimension fragment](https://www.w3.org/TR/media-frags/#naming-space) to achieve this goal: each panel and balloon can be visually located in the page using a rectangle.
 
@@ -54,12 +57,13 @@ To go beyond these constraints, we would ideally need to introduce the following
 * New elements to reference a visual element with a spatial dimension in `<seq>` and `<par>` ([GitHub issue](https://github.com/w3c/epub-specs/issues/2883))
 * And a new value in `epub:type` to identify descriptions ([GitHub issue](https://github.com/w3c/epub-specs/issues/2936))
 
-The level 1 examples in this repo are built on top of these extensions, respectively using:
+The level 1 examples in this repo are built on top of these extensions:
 
 * `epub:imgref` in `<seq>` to locate panels
-* and `<img>` in `<par>` to locate balloons
+* `<img>` in `<par>` to locate balloons
+* and `description` in `epub:type`
 
-Work on multi granularity for this example is on-going as well, allowing reading systems to support word by word highlighting.
+Work on multi-granularity for this example is on-going as well, allowing reading systems to support word by word highlighting.
 
 ## Level 2
 
