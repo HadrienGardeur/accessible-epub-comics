@@ -1,12 +1,12 @@
 <smil xmlns="http://www.w3.org/ns/SMIL" xmlns:epub="http://www.idpf.org/2007/ops" version="3.0">
   <body>
-    <seq epub:type="panel" epub:textref="page1.xhtml#xywh=percent:4.1,0.9,91.8,47.6">
+    <seq epub:type="panel" epub:textref="page1.xhtml#page1-panel1" epub:imgref="page1.xhtml#xywh=41,12,910,654">
       <par epub:type="description">
         <text src="page1.xhtml#page1-panel1-description"/>
         <audio src="audio/page1-panel1-description.mp3"/>
       </par>
     </seq>
-    <seq epub:type="panel" epub:textref="page1.xhtml#xywh=percent:4.1,50.5,30.0,21.8">
+    <seq epub:type="panel" epub:textref="page1.xhtml#page1-panel2" epub:imgref="page1.xhtml#xywh=41,693,297,300">
       <par epub:type="description">
         <text src="page1.xhtml#page1-panel2-description"/>
         <audio src="audio/page1-panel2-description.mp3"/>
@@ -16,7 +16,7 @@
         <audio src="audio/page1-panel2-bubble.mp3"/>
       </par>
     </seq>
-    <seq epub:type="panel" epub:textref="page1.xhtml#xywh=percent:35.5,50.5,60.5,21.8">
+    <seq epub:type="panel" epub:textref="page1.xhtml#page1-panel3" epub:imgref="page1.xhtml#xywh=352,693,600,300">
       <par epub:type="description">
         <text src="page1.xhtml#page1-panel3-description"/>
         <audio src="audio/page1-panel3-description.mp3"/>
@@ -30,19 +30,19 @@
         <audio src="audio/page1-panel3-bubble2.mp3"/>
       </par>
     </seq>
-    <seq epub:type="panel" epub:textref="page1.xhtml#xywh=percent:4.1,74.2,91.8,22.9">
+    <seq epub:type="panel" epub:textref="page1.xhtml#page1-panel4" epub:imgref="page1.xhtml#xywh=41,1019,910,314">
       <par epub:type="description">
         <text src="page1.xhtml#page1-panel4-description"/>
         <audio src="audio/page1-panel4-description.mp3"/>
       </par>
     </seq>
-    <seq epub:type="panel" epub:textref="page2.xhtml#xywh=percent:4.1,0.9,91.8,22.7">
+    <seq epub:type="panel" epub:textref="page2.xhtml#page2-panel1" epub:imgref="page2.xhtml#xywh=41,12,910,312">
       <par epub:type="description">
         <text src="page2.xhtml#page2-panel1-description"/>
         <audio src="audio/page2-panel1-description.mp3"/>
       </par>
     </seq>
-    <seq epub:type="panel" epub:textref="page2.xhtml#xywh=percent:4.1,25.6,91.8,25.7">
+    <seq epub:type="panel" epub:textref="page2.xhtml#page2-panel2" epub:imgref="page2.xhtml#xywh=41,351,910,353">
       <par epub:type="description">
         <text src="page2.xhtml#page2-panel2-description"/>
         <audio src="audio/page2-panel2-description.mp3"/>
@@ -56,13 +56,13 @@
         <audio src="audio/page2-panel2-bubble2.mp3"/>
       </par>
     </seq>
-    <seq epub:type="panel" epub:textref="page2.xhtml#xywh=percent:4.1,53.2,30.1,43.8">
+    <seq epub:type="panel" epub:textref="page2.xhtml#page2-panel3" epub:imgref="page2.xhtml#xywh=41,730,298,602">
       <par epub:type="description">
         <text src="page2.xhtml#page2-panel3-description"/>
         <audio src="audio/page2-panel3-description.mp3"/>
       </par>
     </seq>
-    <seq epub:type="panel" epub:textref="page2.xhtml#xywh=percent:35.7,53.2,28.7,43.8">
+    <seq epub:type="panel" epub:textref="page2.xhtml#page2-panel4" epub:imgref="page2.xhtml#xywh=354,730,285,602">
       <par epub:type="description">
         <text src="page2.xhtml#page2-panel4-description"/>
         <audio src="audio/page2-panel4-description.mp3"/>
@@ -72,7 +72,7 @@
         <audio src="audio/page2-panel4-bubble.mp3"/>
       </par>
     </seq>
-    <seq epub:type="panel" epub:textref="page2.xhtml#xywh=percent:65.8,53.2,30.1,43.8">
+    <seq epub:type="panel" epub:textref="page2.xhtml#page2-panel5" epub:imgref="page2.xhtml#xywh=653,730,298,602">
       <par epub:type="description">
         <text src="page2.xhtml#page2-panel5-description"/>
         <audio src="audio/page2-panel5-description.mp3"/>
@@ -82,31 +82,31 @@
         <audio src="audio/page2-panel5-bubble.mp3"/>
       </par>
     </seq>
-    <seq epub:type="panel" epub:textref="page3.xhtml#xywh=percent:4.1,0.9,91.8,19.8">
+    <seq epub:type="panel" epub:textref="page3.xhtml#page3-panel1" epub:imgref="page3.xhtml#xywh=41,12,910,272">
       <par epub:type="description">
         <text src="page3.xhtml#page3-panel1-description"/>
         <audio src="audio/page3-panel1-description.mp3"/>
       </par>
     </seq>
-    <seq epub:type="panel" epub:textref="page3.xhtml#xywh=percent:4.1,22.7,91.8,16.8">
+    <seq epub:type="panel" epub:textref="page3.xhtml#page3-panel2" epub:imgref="page3.xhtml#xywh=41,312,910,230">
       <par epub:type="description">
         <text src="page3.xhtml#page3-panel2-description"/>
         <audio src="audio/page3-panel2-description.mp3"/>
       </par>
     </seq>
-    <seq epub:type="panel" epub:textref="page3.xhtml#xywh=percent:4.1,41.4,91.8,17.0">
+    <seq epub:type="panel" epub:textref="page3.xhtml#page3-panel3" epub:imgref="page3.xhtml#xywh=41,568,910,234">
       <par epub:type="description">
         <text src="page3.xhtml#page3-panel3-description"/>
         <audio src="audio/page3-panel3-description.mp3"/>
       </par>
     </seq>
-    <seq epub:type="panel" epub:textref="page3.xhtml#xywh=percent:4.1,60.3,91.8,36.8">
+    <seq epub:type="panel" epub:textref="page3.xhtml#page3-panel4" epub:imgref="page3.xhtml#xywh=41,828,910,505">
       <par epub:type="description">
         <text src="page3.xhtml#page3-panel4-description"/>
         <audio src="audio/page3-panel4-description.mp3"/>
       </par>
     </seq>
-    <seq epub:type="panel" epub:textref="page4.xhtml#xywh=percent:4.1,0.9,45.3,23.7">
+    <seq epub:type="panel" epub:textref="page4.xhtml#page4-panel1" epub:imgref="page4.xhtml#xywh=41,12,449,326">
       <par epub:type="description">
         <text src="page4.xhtml#page4-panel1-description"/>
         <audio src="audio/page4-panel1-description.mp3"/>
@@ -116,13 +116,13 @@
         <audio src="audio/page4-panel1-bubble.mp3"/>
       </par>
     </seq>
-   <seq epub:type="panel" epub:textref="page4.xhtml#xywh=percent:50.7,0.9,45.3,23.7">
+    <seq epub:type="panel" epub:textref="page4.xhtml#page4-panel2" epub:imgref="page4.xhtml#xywh=503,12,449,326">
       <par epub:type="description">
         <text src="page4.xhtml#page4-panel2-description"/>
         <audio src="audio/page4-panel2-description.mp3"/>
       </par>
     </seq>
-    <seq epub:type="panel" epub:textref="page4.xhtml#xywh=percent:4.1,26.7,91.8,28.8">
+    <seq epub:type="panel" epub:textref="page4.xhtml#page4-panel3" epub:imgref="page4.xhtml#xywh=41,367,910,395">
       <par epub:type="description">
         <text src="page4.xhtml#page4-panel3-description"/>
         <audio src="audio/page4-panel3-description.mp3"/>
@@ -132,7 +132,7 @@
         <audio src="audio/page4-panel3-bubble.mp3"/>
       </par>
     </seq>
-    <seq epub:type="panel" epub:textref="page4.xhtml#xywh=percent:4.1,57.3,91.8,39.8">
+    <seq epub:type="panel" epub:textref="page4.xhtml#page4-panel4" epub:imgref="page4.xhtml#xywh=41,787,910,546">
       <par epub:type="description">
         <text src="page4.xhtml#page4-panel4-description"/>
         <audio src="audio/page4-panel4-description.mp3"/>
@@ -146,13 +146,13 @@
         <audio src="audio/page4-panel4-bubble2.mp3"/>
       </par>
     </seq>
-    <seq epub:type="panel" epub:textref="page5.xhtml#xywh=percent:4.1,0.9,91.8,21.3">
+    <seq epub:type="panel" epub:textref="page5.xhtml#page5-panel1" epub:imgref="page5.xhtml#xywh=41,12,910,293">
       <par epub:type="description">
         <text src="page5.xhtml#page5-panel1-description"/>
         <audio src="audio/page5-panel1-description.mp3"/>
       </par>
     </seq>
-   <seq epub:type="panel" epub:textref="page5.xhtml#xywh=percent:4.1,24.3,46.6,37.6">
+    <seq epub:type="panel" epub:textref="page5.xhtml#page5-panel2" epub:imgref="page5.xhtml#xywh=41,334,462,516">
       <par epub:type="description">
         <text src="page5.xhtml#page5-panel2-description"/>
         <audio src="audio/page5-panel2-description.mp3"/>
@@ -162,7 +162,7 @@
         <audio src="audio/page5-panel2-bubble.mp3"/>
       </par>
     </seq>
-    <seq epub:type="panel" epub:textref="page5.xhtml#xywh=percent:52.1,24.3,43.9,37.6">
+    <seq epub:type="panel" epub:textref="page5.xhtml#page5-panel3" epub:imgref="page5.xhtml#xywh=517,334,435,516">
       <par epub:type="description">
         <text src="page5.xhtml#page5-panel3-description"/>
         <audio src="audio/page5-panel3-description.mp3"/>
@@ -172,7 +172,7 @@
         <audio src="audio/page5-panel3-bubble.mp3"/>
       </par>
     </seq>
-    <seq epub:type="panel" epub:textref="page5.xhtml#xywh=percent:4.1,63.8,91.8,33.3">
+    <seq epub:type="panel" epub:textref="page5.xhtml#page5-panel4" epub:imgref="page5.xhtml#xywh=41,876,910,457">
       <par epub:type="description">
         <text src="page5.xhtml#page5-panel4-description"/>
         <audio src="audio/page5-panel4-description.mp3"/>
@@ -182,19 +182,19 @@
         <audio src="audio/page5-panel4-bubble.mp3"/>
       </par>
     </seq>
-    <seq epub:type="panel" epub:textref="page6.xhtml#xywh=percent:4.1,0.9,91.8,32.7">
+    <seq epub:type="panel" epub:textref="page6.xhtml#page6-panel1" epub:imgref="page6.xhtml#xywh=41,12,910,449">
       <par epub:type="description">
         <text src="page6.xhtml#page6-panel1-description"/>
         <audio src="audio/page6-panel1-description.mp3"/>
       </par>
     </seq>
-   <seq epub:type="panel" epub:textref="page6.xhtml#xywh=percent:4.1,35.6,23.3,28.8">
+    <seq epub:type="panel" epub:textref="page6.xhtml#page6-panel2" epub:imgref="page6.xhtml#xywh=41,489,231,395">
       <par epub:type="description">
         <text src="page6.xhtml#page6-panel2-description"/>
         <audio src="audio/page6-panel2-description.mp3"/>
       </par>
     </seq>
-    <seq epub:type="panel" epub:textref="page6.xhtml#xywh=percent:28.7,35.6,67.2,28.8">
+    <seq epub:type="panel" epub:textref="page6.xhtml#page6-panel3" epub:imgref="page6.xhtml#xywh=285,489,666,395">
       <par epub:type="description">
         <text src="page6.xhtml#page6-panel3-description"/>
         <audio src="audio/page6-panel3-description.mp3"/>
@@ -208,7 +208,7 @@
         <audio src="audio/page6-panel3-bubble2.mp3"/>
       </par>
     </seq>
-    <seq epub:type="panel" epub:textref="page6.xhtml#xywh=percent:4.1,66.4,91.8,30.7">
+    <seq epub:type="panel" epub:textref="page6.xhtml#page6-panel4" epub:imgref="page6.xhtml#xywh=41,912,910,421">
       <par epub:type="description">
         <text src="page6.xhtml#page6-panel4-description1"/>
         <audio src="audio/page6-panel4-description1.mp3"/>
@@ -222,7 +222,7 @@
         <audio src="audio/page6-panel4-description2.mp3"/>
       </par>
     </seq>
-    <seq epub:type="panel" epub:textref="page7.xhtml#xywh=percent:4.1,0.9,91.8,29.9">
+    <seq epub:type="panel" epub:textref="page7.xhtml#page7-panel1" epub:imgref="page7.xhtml#xywh=41,12,910,411">
       <par epub:type="description">
         <text src="page7.xhtml#page7-panel1-description"/>
         <audio src="audio/page7-panel1-description.mp3"/>
@@ -236,13 +236,13 @@
         <audio src="audio/page7-panel1-bubble2.mp3"/>
       </par>
     </seq>
-   <seq epub:type="panel" epub:textref="page7.xhtml#xywh=percent:12.1,32.5,75.5,15.8">
+    <seq epub:type="panel" epub:textref="page7.xhtml#page7-panel2" epub:imgref="page7.xhtml#xywh=120,446,749,217">
       <par epub:type="description">
         <text src="page7.xhtml#page7-panel2-description"/>
         <audio src="audio/page7-panel2-description.mp3"/>
       </par>
     </seq>
-    <seq epub:type="panel" epub:textref="page7.xhtml#xywh=percent:4.1,50.3,91.8,46.8">
+    <seq epub:type="panel" epub:textref="page7.xhtml#page7-panel3" epub:imgref="page7.xhtml#xywh=41,691,910,642">
       <par epub:type="description">
         <text src="page7.xhtml#page7-panel3-description"/>
         <audio src="audio/page7-panel3-description.mp3"/>

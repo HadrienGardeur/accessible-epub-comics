@@ -40,22 +40,26 @@ To meet the requirements of dyslexic and some low-vision users, we would ideally
 
 EPUB 3.4 does not provide the mean to anchor text to a region of an image or a fixed layout resource in general, but [it leaves the door open to use additional fragments in SMIL](https://w3c.github.io/epub-specs/epub34/authoring/#sec-media-overlays-fragids:~:text=Other%20fragment%20identifier%20schemes%20MAY%20be%20used%20but%20reading%20systems%20might%20not%20support%20such%20identifiers.).
 
-Level 1 currently relies on [a spatial dimension fragment](https://www.w3.org/TR/media-frags/#naming-space) to achieve this goal:
+Level 1 relies on [a spatial dimension fragment](https://www.w3.org/TR/media-frags/#naming-space) to achieve this goal: each panel and balloon can be visually located in the page using a rectangle.
 
-* Each panel in the SMIL references a rectangle using percentages
-* But this is currently done using `epub:textref` rather than a dedicated property
+The lack of a dedicated element limits what can be done with the current specification:
 
-The lack of a dedicated element limits what can be done with the current EPUB 3.4 specification:
-
-* We can alternate between fragments using spatial dimensions for panels and IDs for descriptions and bubbles
-* But [the content model](https://w3c.github.io/epub-specs/epub34/authoring/#sec-smil-par-elem) disallows the use of multiple `<text>` elements, which means that we can't reference visual fragments for `balloon`, `text-area` and `sound-area`
+* We could alternate between fragments using spatial dimensions and IDs
+* But [the content model](https://w3c.github.io/epub-specs/epub34/authoring/#sec-smil-par-elem) disallows the use of multiple `<text>` elements, which means that we can't reference visual fragments for `balloon`, `text-area` and `sound-area` and provide a textual equivalent at the same time
 
 Skippability is also an issue since dyslexic readers do not necessarily need image descriptions and would need a way to skip them. The current vocabulary for `epub:type` lacks an adequate term to identify these descriptions.
 
 To go beyond these constraints, we would ideally need to introduce the following changes in EPUB 3.5:
 
 * New elements to reference a visual element with a spatial dimension in `<seq>` and `<par>` ([GitHub issue](https://github.com/w3c/epub-specs/issues/2883))
-* A new value in `epub:type` to identify descriptions ([GitHub issue](https://github.com/w3c/epub-specs/issues/2936))
+* And a new value in `epub:type` to identify descriptions ([GitHub issue](https://github.com/w3c/epub-specs/issues/2936))
+
+The level 1 examples in this repo are built on top of these extensions, respectively using:
+
+* `epub:imgref` in `<seq>` to locate panels
+* and `<img>` in `<par>` to locate balloons
+
+Work on multi granularity for this example is on-going as well, allowing reading systems to support word by word highlighting.
 
 ## Level 2
 
