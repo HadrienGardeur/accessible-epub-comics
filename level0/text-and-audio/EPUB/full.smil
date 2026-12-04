@@ -3,249 +3,249 @@
     <seq epub:type="panel" epub:textref="page1.xhtml#page1-panel1">
       <par epub:type="description">
         <text src="page1.xhtml#page1-panel1-description"/>
-        <audio src="audio/page1-panel1-description.mp3"/>
+        <audio src="audio/page1-panel1-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:12.648"/>
       </par>
     </seq>
     <seq epub:type="panel" epub:textref="page1.xhtml#page1-panel2">
       <par epub:type="description">
         <text src="page1.xhtml#page1-panel2-description"/>
-        <audio src="audio/page1-panel2-description.mp3"/>
+        <audio src="audio/page1-panel2-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:04.392"/>
       </par>
       <par epub:type="balloon">
         <text src="page1.xhtml#page1-panel2-bubble"/>
-        <audio src="audio/page1-panel2-bubble.mp3"/>
+        <audio src="audio/page1-panel2-bubble.mp3" clipBegin="0:00:00.000" clipEnd="0:00:06.144"/>
       </par>
     </seq>
     <seq epub:type="panel" epub:textref="page1.xhtml#page1-panel3">
       <par epub:type="description">
         <text src="page1.xhtml#page1-panel3-description"/>
-        <audio src="audio/page1-panel3-description.mp3"/>
+        <audio src="audio/page1-panel3-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:08.136"/>
       </par>
       <par epub:type="balloon">
         <text src="page1.xhtml#page1-panel3-bubble1"/>
-        <audio src="audio/page1-panel3-bubble1.mp3"/>
+        <audio src="audio/page1-panel3-bubble1.mp3" clipBegin="0:00:00.000" clipEnd="0:00:01.656"/>
       </par>
       <par epub:type="balloon">
         <text src="page1.xhtml#page1-panel3-bubble2"/>
-        <audio src="audio/page1-panel3-bubble2.mp3"/>
+        <audio src="audio/page1-panel3-bubble2.mp3" clipBegin="0:00:00.000" clipEnd="0:00:04.536"/>
       </par>
     </seq>
     <seq epub:type="panel" epub:textref="page1.xhtml#page1-panel4">
       <par epub:type="description">
         <text src="page1.xhtml#page1-panel4-description"/>
-        <audio src="audio/page1-panel4-description.mp3"/>
+        <audio src="audio/page1-panel4-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:07.224"/>
       </par>
     </seq>
     <seq epub:type="panel" epub:textref="page2.xhtml#page2-panel1">
       <par epub:type="description">
         <text src="page2.xhtml#page2-panel1-description"/>
-        <audio src="audio/page2-panel1-description.mp3"/>
+        <audio src="audio/page2-panel1-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:04.728"/>
       </par>
     </seq>
     <seq epub:type="panel" epub:textref="page2.xhtml#page2-panel2">
       <par epub:type="description">
         <text src="page2.xhtml#page2-panel2-description"/>
-        <audio src="audio/page2-panel2-description.mp3"/>
+        <audio src="audio/page2-panel2-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:08.904"/>
       </par>
       <par epub:type="balloon">
         <text src="page2.xhtml#page2-panel2-bubble1"/>
-        <audio src="audio/page2-panel2-bubble1.mp3"/>
+        <audio src="audio/page2-panel2-bubble1.mp3" clipBegin="0:00:00.000" clipEnd="0:00:06.048"/>
       </par>
       <par epub:type="balloon">
         <text src="page2.xhtml#page2-panel2-bubble2"/>
-        <audio src="audio/page2-panel2-bubble2.mp3"/>
+        <audio src="audio/page2-panel2-bubble2.mp3" clipBegin="0:00:00.000" clipEnd="0:00:04.296"/>
       </par>
     </seq>
     <seq epub:type="panel" epub:textref="page2.xhtml#page2-panel3">
       <par epub:type="description">
         <text src="page2.xhtml#page2-panel3-description"/>
-        <audio src="audio/page2-panel3-description.mp3"/>
+        <audio src="audio/page2-panel3-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:07.320"/>
       </par>
     </seq>
     <seq epub:type="panel" epub:textref="page2.xhtml#page2-panel4">
       <par epub:type="description">
         <text src="page2.xhtml#page2-panel4-description"/>
-        <audio src="audio/page2-panel4-description.mp3"/>
+        <audio src="audio/page2-panel4-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:10.224"/>
       </par>
       <par epub:type="balloon">
         <text src="page2.xhtml#page2-panel4-bubble"/>
-        <audio src="audio/page2-panel4-bubble.mp3"/>
+        <audio src="audio/page2-panel4-bubble.mp3" clipBegin="0:00:00.000" clipEnd="0:00:02.136"/>
       </par>
     </seq>
     <seq epub:type="panel" epub:textref="page2.xhtml#page2-panel5">
       <par epub:type="description">
         <text src="page2.xhtml#page2-panel5-description"/>
-        <audio src="audio/page2-panel5-description.mp3"/>
+        <audio src="audio/page2-panel5-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:08.568"/>
       </par>
       <par epub:type="balloon">
         <text src="page2.xhtml#page2-panel5-bubble"/>
-        <audio src="audio/page2-panel5-bubble.mp3"/>
+        <audio src="audio/page2-panel5-bubble.mp3" clipBegin="0:00:00.000" clipEnd="0:00:01.104"/>
       </par>
     </seq>
     <seq epub:type="panel" epub:textref="page3.xhtml#page3-panel1">
       <par epub:type="description">
         <text src="page3.xhtml#page3-panel1-description"/>
-        <audio src="audio/page3-panel1-description.mp3"/>
+        <audio src="audio/page3-panel1-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:05.376"/>
       </par>
     </seq>
     <seq epub:type="panel" epub:textref="page3.xhtml#page3-panel2">
       <par epub:type="description">
         <text src="page3.xhtml#page3-panel2-description"/>
-        <audio src="audio/page3-panel2-description.mp3"/>
+        <audio src="audio/page3-panel2-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:05.976"/>
       </par>
     </seq>
     <seq epub:type="panel" epub:textref="page3.xhtml#page3-panel3">
       <par epub:type="description">
         <text src="page3.xhtml#page3-panel3-description"/>
-        <audio src="audio/page3-panel3-description.mp3"/>
+        <audio src="audio/page3-panel3-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:05.904"/>
       </par>
     </seq>
     <seq epub:type="panel" epub:textref="page3.xhtml#page3-panel4">
       <par epub:type="description">
         <text src="page3.xhtml#page3-panel4-description"/>
-        <audio src="audio/page3-panel4-description.mp3"/>
+        <audio src="audio/page3-panel4-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:07.920"/>
       </par>
     </seq>
     <seq epub:type="panel" epub:textref="page4.xhtml#page4-panel1">
       <par epub:type="description">
         <text src="page4.xhtml#page4-panel1-description"/>
-        <audio src="audio/page4-panel1-description.mp3"/>
+        <audio src="audio/page4-panel1-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:05.424"/>
       </par>
       <par epub:type="balloon">
         <text src="page4.xhtml#page4-panel1-bubble"/>
-        <audio src="audio/page4-panel1-bubble.mp3"/>
+        <audio src="audio/page4-panel1-bubble.mp3" clipBegin="0:00:00.000" clipEnd="0:00:02.544"/>
       </par>
     </seq>
    <seq epub:type="panel" epub:textref="page4.xhtml#page4-panel2">
       <par epub:type="description">
         <text src="page4.xhtml#page4-panel2-description"/>
-        <audio src="audio/page4-panel2-description.mp3"/>
+        <audio src="audio/page4-panel2-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:04.104"/>
       </par>
     </seq>
     <seq epub:type="panel" epub:textref="page4.xhtml#page4-panel3">
       <par epub:type="description">
         <text src="page4.xhtml#page4-panel3-description"/>
-        <audio src="audio/page4-panel3-description.mp3"/>
+        <audio src="audio/page4-panel3-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:11.136"/>
       </par>
       <par epub:type="balloon">
         <text src="page4.xhtml#page4-panel3-bubble"/>
-        <audio src="audio/page4-panel3-bubble.mp3"/>
+        <audio src="audio/page4-panel3-bubble.mp3" clipBegin="0:00:00.000" clipEnd="0:00:07.968"/>
       </par>
     </seq>
     <seq epub:type="panel" epub:textref="page4.xhtml#page4-panel4">
       <par epub:type="description">
         <text src="page4.xhtml#page4-panel4-description"/>
-        <audio src="audio/page4-panel4-description.mp3"/>
+        <audio src="audio/page4-panel4-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:11.448"/>
       </par>
       <par epub:type="balloon">
         <text src="page4.xhtml#page4-panel4-bubble1"/>
-        <audio src="audio/page4-panel4-bubble1.mp3"/>
+        <audio src="audio/page4-panel4-bubble1.mp3" clipBegin="0:00:00.000" clipEnd="0:00:04.848"/>
       </par>
       <par epub:type="balloon">
         <text src="page4.xhtml#page4-panel4-bubble2"/>
-        <audio src="audio/page4-panel4-bubble2.mp3"/>
+        <audio src="audio/page4-panel4-bubble2.mp3" clipBegin="0:00:00.000" clipEnd="0:00:05.088"/>
       </par>
     </seq>
     <seq epub:type="panel" epub:textref="page5.xhtml#page5-panel1">
       <par epub:type="description">
         <text src="page5.xhtml#page5-panel1-description"/>
-        <audio src="audio/page5-panel1-description.mp3"/>
+        <audio src="audio/page5-panel1-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:12.600"/>
       </par>
     </seq>
    <seq epub:type="panel" epub:textref="page5.xhtml#page5-panel2">
       <par epub:type="description">
         <text src="page5.xhtml#page5-panel2-description"/>
-        <audio src="audio/page5-panel2-description.mp3"/>
+        <audio src="audio/page5-panel2-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:10.392"/>
       </par>
       <par epub:type="balloon">
         <text src="page5.xhtml#page5-panel2-bubble"/>
-        <audio src="audio/page5-panel2-bubble.mp3"/>
+        <audio src="audio/page5-panel2-bubble.mp3" clipBegin="0:00:00.000" clipEnd="0:00:05.664"/>
       </par>
     </seq>
     <seq epub:type="panel" epub:textref="page5.xhtml#page5-panel3">
       <par epub:type="description">
         <text src="page5.xhtml#page5-panel3-description"/>
-        <audio src="audio/page5-panel3-description.mp3"/>
+        <audio src="audio/page5-panel3-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:05.640"/>
       </par>
       <par epub:type="balloon">
         <text src="page5.xhtml#page5-panel3-bubble"/>
-        <audio src="audio/page5-panel3-bubble.mp3"/>
+        <audio src="audio/page5-panel3-bubble.mp3" clipBegin="0:00:00.000" clipEnd="0:00:04.848"/>
       </par>
     </seq>
     <seq epub:type="panel" epub:textref="page5.xhtml#page5-panel4">
       <par epub:type="description">
         <text src="page5.xhtml#page5-panel4-description"/>
-        <audio src="audio/page5-panel4-description.mp3"/>
+        <audio src="audio/page5-panel4-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:07.272"/>
       </par>
       <par epub:type="balloon">
         <text src="page5.xhtml#page5-panel4-bubble"/>
-        <audio src="audio/page5-panel4-bubble.mp3"/>
+        <audio src="audio/page5-panel4-bubble.mp3" clipBegin="0:00:00.000" clipEnd="0:00:04.368"/>
       </par>
     </seq>
     <seq epub:type="panel" epub:textref="page6.xhtml#page6-panel1">
       <par epub:type="description">
         <text src="page6.xhtml#page6-panel1-description"/>
-        <audio src="audio/page6-panel1-description.mp3"/>
+        <audio src="audio/page6-panel1-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:09.744"/>
       </par>
     </seq>
    <seq epub:type="panel" epub:textref="page6.xhtml#page6-panel2">
       <par epub:type="description">
         <text src="page6.xhtml#page6-panel2-description"/>
-        <audio src="audio/page6-panel2-description.mp3"/>
+        <audio src="audio/page6-panel2-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:04.008"/>
       </par>
     </seq>
     <seq epub:type="panel" epub:textref="page6.xhtml#page6-panel3">
       <par epub:type="description">
         <text src="page6.xhtml#page6-panel3-description"/>
-        <audio src="audio/page6-panel3-description.mp3"/>
+        <audio src="audio/page6-panel3-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:13.176"/>
       </par>
       <par epub:type="balloon">
         <text src="page6.xhtml#page6-panel3-bubble1"/>
-        <audio src="audio/page6-panel3-bubble1.mp3"/>
+        <audio src="audio/page6-panel3-bubble1.mp3" clipBegin="0:00:00.000" clipEnd="0:00:05.904"/>
       </par>
       <par epub:type="balloon">
         <text src="page6.xhtml#page6-panel3-bubble2"/>
-        <audio src="audio/page6-panel3-bubble2.mp3"/>
+        <audio src="audio/page6-panel3-bubble2.mp3" clipBegin="0:00:00.000" clipEnd="0:00:03.744"/>
       </par>
     </seq>
     <seq epub:type="panel" epub:textref="page6.xhtml#page6-panel4">
       <par epub:type="description">
         <text src="page6.xhtml#page6-panel4-description1"/>
-        <audio src="audio/page6-panel4-description1.mp3"/>
+        <audio src="audio/page6-panel4-description1.mp3" clipBegin="0:00:00.000" clipEnd="0:00:10.080"/>
       </par>
       <par epub:type="balloon">
         <text src="page6.xhtml#page6-panel4-bubble"/>
-        <audio src="audio/page6-panel4-bubble.mp3"/>
+        <audio src="audio/page6-panel4-bubble.mp3" clipBegin="0:00:00.000" clipEnd="0:00:03.576"/>
       </par>
       <par epub:type="description">
         <text src="page6.xhtml#page6-panel4-description2"/>
-        <audio src="audio/page6-panel4-description2.mp3"/>
+        <audio src="audio/page6-panel4-description2.mp3" clipBegin="0:00:00.000" clipEnd="0:00:10.008"/>
       </par>
     </seq>
     <seq epub:type="panel" epub:textref="page7.xhtml#page7-panel1">
       <par epub:type="description">
         <text src="page7.xhtml#page7-panel1-description"/>
-        <audio src="audio/page7-panel1-description.mp3"/>
+        <audio src="audio/page7-panel1-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:10.968"/>
       </par>
       <par epub:type="balloon">
         <text src="page7.xhtml#page7-panel1-bubble1"/>
-        <audio src="audio/page7-panel1-bubble1.mp3"/>
+        <audio src="audio/page7-panel1-bubble1.mp3" clipBegin="0:00:00.000" clipEnd="0:00:03.336"/>
       </par>
       <par epub:type="balloon">
         <text src="page7.xhtml#page7-panel1-bubble2"/>
-        <audio src="audio/page7-panel1-bubble2.mp3"/>
+        <audio src="audio/page7-panel1-bubble2.mp3" clipBegin="0:00:00.000" clipEnd="0:00:03.576"/>
       </par>
     </seq>
    <seq epub:type="panel" epub:textref="page7.xhtml#page7-panel2">
       <par epub:type="description">
         <text src="page7.xhtml#page7-panel2-description"/>
-        <audio src="audio/page7-panel2-description.mp3"/>
+        <audio src="audio/page7-panel2-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:07.704"/>
       </par>
     </seq>
     <seq epub:type="panel" epub:textref="page7.xhtml#page7-panel3">
       <par epub:type="description">
         <text src="page7.xhtml#page7-panel3-description"/>
-        <audio src="audio/page7-panel3-description.mp3"/>
+        <audio src="audio/page7-panel3-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:11.616"/>
       </par>
     </seq>
   </body>
