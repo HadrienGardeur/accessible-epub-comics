@@ -9,8 +9,9 @@ Through a series of examples, it highlights how EPUB can be leveraged today and 
 
 ## Level 0
 
-> [!NOTE]  
+> [!WARNING]  
 > To make these examples compatible with Apple Books, I had to include both `clipBegin` and `clipEnd` for every `<audio>` reference in SMIL. This is not required according to the specification.
+> Apple Books also requires one SMIL per XHTML, otherwise it will start looping over audio files multiple times.
 
 For this level, the focus is entirely on [EPUB 3.4](https://w3c.github.io/epub-specs/epub34/authoring/) and what can be done today according to the specification.
 
