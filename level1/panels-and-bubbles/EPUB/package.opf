@@ -2,7 +2,7 @@
   <metadata>
     <dc:title>Accessible Comic - Level 1 - Panels and Bubbles</dc:title>
     <dc:identifier id="pub-id">https://www.peppercarrot.com/en/article377/episode-17-a-fresh-start</dc:identifier>
-    <meta property="dcterms:modified">2026-12-27T00:00:00Z</meta>
+    <meta property="dcterms:modified">2026-12-28T00:00:00Z</meta>
     <dc:creator>David Revoy</dc:creator>
     <dc:date>2026-02-07</dc:date>
     <dc:language>en</dc:language>
@@ -119,5 +119,58 @@
       <meta property="rendition:layout">reflowable</meta>
     </metadata>
     <link href="script.xhtml"/>
+  </collection>
+  <collection role="alternate">
+    <metadata>
+      <meta property="schema:accessMode">auditory</meta>
+    </metadata>
+    <link href="audio/page1-panel1-description.mp3"/>
+    <link href="audio/page1-panel2-description.mp3"/>
+    <link href="audio/page1-panel2-bubble.mp3"/>
+    <link href="audio/page1-panel3-description.mp3"/>
+    <link href="audio/page1-panel3-bubble1.mp3"/>
+    <link href="audio/page1-panel3-bubble2.mp3"/>
+    <link href="audio/page1-panel4-description.mp3"/>
+    <link href="audio/page2-panel1-description.mp3"/>
+    <link href="audio/page2-panel2-description.mp3"/>
+    <link href="audio/page2-panel2-bubble1.mp3"/>
+    <link href="audio/page2-panel2-bubble2.mp3"/>
+    <link href="audio/page2-panel3-description.mp3"/>
+    <link href="audio/page2-panel4-description.mp3"/>
+    <link href="audio/page2-panel4-bubble.mp3"/>
+    <link href="audio/page2-panel5-description.mp3"/>
+    <link href="audio/page2-panel5-bubble.mp3"/>
+    <link href="audio/page3-panel1-description.mp3"/>
+    <link href="audio/page3-panel2-description.mp3"/>
+    <link href="audio/page3-panel3-description.mp3"/>
+    <link href="audio/page3-panel4-description.mp3"/>
+    <link href="audio/page4-panel1-description.mp3"/>
+    <link href="audio/page4-panel1-bubble.mp3"/>
+    <link href="audio/page4-panel2-description.mp3"/>
+    <link href="audio/page4-panel3-description.mp3"/>
+    <link href="audio/page4-panel3-bubble.mp3"/>
+    <link href="audio/page4-panel4-description.mp3"/>
+    <link href="audio/page4-panel4-bubble1.mp3"/>
+    <link href="audio/page4-panel4-bubble2.mp3"/>
+    <link href="audio/page5-panel1-description.mp3"/>
+    <link href="audio/page5-panel2-description.mp3"/>
+    <link href="audio/page5-panel2-bubble.mp3"/>
+    <link href="audio/page5-panel3-description.mp3"/>
+    <link href="audio/page5-panel3-bubble.mp3"/>
+    <link href="audio/page5-panel4-description.mp3"/>
+    <link href="audio/page5-panel4-bubble.mp3"/>
+    <link href="audio/page6-panel1-description.mp3"/>
+    <link href="audio/page6-panel2-description.mp3"/>
+    <link href="audio/page6-panel3-description.mp3"/>
+    <link href="audio/page6-panel3-bubble1.mp3"/>
+    <link href="audio/page6-panel3-bubble2.mp3"/>
+    <link href="audio/page6-panel4-description1.mp3"/>
+    <link href="audio/page6-panel4-bubble.mp3"/>
+    <link href="audio/page6-panel4-description2.mp3"/>
+    <link href="audio/page7-panel1-description.mp3"/>
+    <link href="audio/page7-panel1-bubble1.mp3"/>
+    <link href="audio/page7-panel1-bubble2.mp3"/>
+    <link href="audio/page7-panel2-description.mp3"/>
+    <link href="audio/page7-panel3-description.mp3"/>
   </collection>
 </package>
