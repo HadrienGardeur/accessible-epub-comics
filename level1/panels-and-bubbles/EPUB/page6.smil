@@ -1,0 +1,47 @@
+<smil xmlns="http://www.w3.org/ns/SMIL" xmlns:epub="http://www.idpf.org/2007/ops" version="3.0">
+  <body>
+    <seq epub:type="panel" epub:textref="page6.xhtml#page6-panel1" epub:imgref="page6.xhtml#xywh=41,12,910,449">
+      <par epub:type="description">
+        <text src="page6.xhtml#page6-panel1-description"/>
+        <audio src="audio/page6-panel1-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:09.744"/>
+      </par>
+    </seq>
+    <seq epub:type="panel" epub:textref="page6.xhtml#page6-panel2" epub:imgref="page6.xhtml#xywh=41,489,231,395">
+      <par epub:type="description">
+        <text src="page6.xhtml#page6-panel2-description"/>
+        <audio src="audio/page6-panel2-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:04.008"/>
+      </par>
+    </seq>
+    <seq epub:type="panel" epub:textref="page6.xhtml#page6-panel3" epub:imgref="page6.xhtml#xywh=285,489,666,395">
+      <par epub:type="description">
+        <text src="page6.xhtml#page6-panel3-description"/>
+        <audio src="audio/page6-panel3-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:13.176"/>
+      </par>
+      <par epub:type="balloon">
+        <text src="page6.xhtml#page6-panel3-bubble1"/>
+        <audio src="audio/page6-panel3-bubble1.mp3" clipBegin="0:00:00.000" clipEnd="0:00:05.904"/>
+        <img src="page6.xhtml#xywh=290,489,409,144"/>
+      </par>
+      <par epub:type="balloon">
+        <text src="page6.xhtml#page6-panel3-bubble2"/>
+        <audio src="audio/page6-panel3-bubble2.mp3" clipBegin="0:00:00.000" clipEnd="0:00:03.744"/>
+        <img src="page6.xhtml#xywh=707,600,229,99"/>
+      </par>
+    </seq>
+    <seq epub:type="panel" epub:textref="page6.xhtml#page6-panel4" epub:imgref="page6.xhtml#xywh=41,912,910,421">
+      <par epub:type="description">
+        <text src="page6.xhtml#page6-panel4-description1"/>
+        <audio src="audio/page6-panel4-description1.mp3" clipBegin="0:00:00.000" clipEnd="0:00:10.080"/>
+      </par>
+      <par epub:type="balloon">
+        <text src="page6.xhtml#page6-panel4-bubble"/>
+        <audio src="audio/page6-panel4-bubble.mp3" clipBegin="0:00:00.000" clipEnd="0:00:03.576"/>
+        <img src="page6.xhtml#xywh=83,912,239,111"/>
+      </par>
+      <par epub:type="description">
+        <text src="page6.xhtml#page6-panel4-description2"/>
+        <audio src="audio/page6-panel4-description2.mp3" clipBegin="0:00:00.000" clipEnd="0:00:10.008"/>
+      </par>
+    </seq>
+  </body>
+</smil>

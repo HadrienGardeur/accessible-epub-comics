@@ -1,0 +1,40 @@
+<smil xmlns="http://www.w3.org/ns/SMIL" xmlns:epub="http://www.idpf.org/2007/ops" version="3.0">
+  <body>
+    <seq epub:type="panel" epub:textref="page1.xhtml#page1-panel1" epub:imgref="page1.xhtml#xywh=41,12,910,654">
+      <par epub:type="description">
+        <text src="page1.xhtml#page1-panel1-description"/>
+        <audio src="audio/page1-panel1-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:12.648"/>
+      </par>
+    </seq>
+    <seq epub:type="panel" epub:textref="page1.xhtml#page1-panel2" epub:imgref="page1.xhtml#xywh=41,693,297,300">
+      <par epub:type="description">
+        <text src="page1.xhtml#page1-panel2-description"/>
+        <audio src="audio/page1-panel2-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:04.392"/>
+      </par>
+      <par epub:type="balloon">
+        <text src="page1.xhtml#page1-panel2-bubble"/>
+        <audio src="audio/page1-panel2-bubble.mp3" clipBegin="0:00:00.000" clipEnd="0:00:06.144"/>
+      </par>
+    </seq>
+    <seq epub:type="panel" epub:textref="page1.xhtml#page1-panel3" epub:imgref="page1.xhtml#xywh=352,693,600,300">
+      <par epub:type="description">
+        <text src="page1.xhtml#page1-panel3-description"/>
+        <audio src="audio/page1-panel3-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:08.136"/>
+      </par>
+      <par epub:type="balloon">
+        <text src="page1.xhtml#page1-panel3-bubble1"/>
+        <audio src="audio/page1-panel3-bubble1.mp3" clipBegin="0:00:00.000" clipEnd="0:00:01.656"/>
+      </par>
+      <par epub:type="balloon">
+        <text src="page1.xhtml#page1-panel3-bubble2"/>
+        <audio src="audio/page1-panel3-bubble2.mp3" clipBegin="0:00:00.000" clipEnd="0:00:04.536"/>
+      </par>
+    </seq>
+    <seq epub:type="panel" epub:textref="page1.xhtml#page1-panel4" epub:imgref="page1.xhtml#xywh=41,1019,910,314">
+      <par epub:type="description">
+        <text src="page1.xhtml#page1-panel4-description"/>
+        <audio src="audio/page1-panel4-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:07.224"/>
+      </par>
+    </seq>
+  </body>
+</smil>

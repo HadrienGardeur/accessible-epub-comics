@@ -1,0 +1,28 @@
+<smil xmlns="http://www.w3.org/ns/SMIL" xmlns:epub="http://www.idpf.org/2007/ops" version="3.0">
+  <body>
+    <seq epub:type="panel" epub:textref="page3.xhtml#page3-panel1" epub:imgref="page3.xhtml#xywh=41,12,910,272">
+      <par epub:type="description">
+        <text src="page3.xhtml#page3-panel1-description"/>
+        <audio src="audio/page3-panel1-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:05.376"/>
+      </par>
+    </seq>
+    <seq epub:type="panel" epub:textref="page3.xhtml#page3-panel2" epub:imgref="page3.xhtml#xywh=41,312,910,230">
+      <par epub:type="description">
+        <text src="page3.xhtml#page3-panel2-description"/>
+        <audio src="audio/page3-panel2-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:05.976"/>
+      </par>
+    </seq>
+    <seq epub:type="panel" epub:textref="page3.xhtml#page3-panel3" epub:imgref="page3.xhtml#xywh=41,568,910,234">
+      <par epub:type="description">
+        <text src="page3.xhtml#page3-panel3-description"/>
+        <audio src="audio/page3-panel3-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:05.904"/>
+      </par>
+    </seq>
+    <seq epub:type="panel" epub:textref="page3.xhtml#page3-panel4" epub:imgref="page3.xhtml#xywh=41,828,910,505">
+      <par epub:type="description">
+        <text src="page3.xhtml#page3-panel4-description"/>
+        <audio src="audio/page3-panel4-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:07.920"/>
+      </par>
+    </seq>
+  </body>
+</smil>

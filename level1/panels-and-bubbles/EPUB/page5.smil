@@ -1,0 +1,43 @@
+<smil xmlns="http://www.w3.org/ns/SMIL" xmlns:epub="http://www.idpf.org/2007/ops" version="3.0">
+  <body>
+    <seq epub:type="panel" epub:textref="page5.xhtml#page5-panel1" epub:imgref="page5.xhtml#xywh=41,12,910,293">
+      <par epub:type="description">
+        <text src="page5.xhtml#page5-panel1-description"/>
+        <audio src="audio/page5-panel1-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:12.600"/>
+      </par>
+    </seq>
+    <seq epub:type="panel" epub:textref="page5.xhtml#page5-panel2" epub:imgref="page5.xhtml#xywh=41,334,462,516">
+      <par epub:type="description">
+        <text src="page5.xhtml#page5-panel2-description"/>
+        <audio src="audio/page5-panel2-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:10.392"/>
+      </par>
+      <par epub:type="balloon">
+        <text src="page5.xhtml#page5-panel2-bubble"/>
+        <audio src="audio/page5-panel2-bubble.mp3" clipBegin="0:00:00.000" clipEnd="0:00:05.664"/>
+        <img src="page5.xhtml#xywh=292,647,203,188"/>
+      </par>
+    </seq>
+    <seq epub:type="panel" epub:textref="page5.xhtml#page5-panel3" epub:imgref="page5.xhtml#xywh=517,334,435,516">
+      <par epub:type="description">
+        <text src="page5.xhtml#page5-panel3-description"/>
+        <audio src="audio/page5-panel3-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:05.640"/>
+      </par>
+      <par epub:type="balloon">
+        <text src="page5.xhtml#page5-panel3-bubble"/>
+        <audio src="audio/page5-panel3-bubble.mp3" clipBegin="0:00:00.000" clipEnd="0:00:04.848"/>
+        <img src="page5.xhtml#xywh=519,335,431,133"/>
+      </par>
+    </seq>
+    <seq epub:type="panel" epub:textref="page5.xhtml#page5-panel4" epub:imgref="page5.xhtml#xywh=41,876,910,457">
+      <par epub:type="description">
+        <text src="page5.xhtml#page5-panel4-description"/>
+        <audio src="audio/page5-panel4-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:07.272"/>
+      </par>
+      <par epub:type="balloon">
+        <text src="page5.xhtml#page5-panel4-bubble"/>
+        <audio src="audio/page5-panel4-bubble.mp3" clipBegin="0:00:00.000" clipEnd="0:00:04.368"/>
+        <img src="page5.xhtml#xywh=195,921,268,142"/>
+      </par>
+    </seq>
+  </body>
+</smil>

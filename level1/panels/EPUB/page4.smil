@@ -1,0 +1,44 @@
+<smil xmlns="http://www.w3.org/ns/SMIL" xmlns:epub="http://www.idpf.org/2007/ops" version="3.0">
+  <body>
+    <seq epub:type="panel" epub:textref="page4.xhtml#page4-panel1" epub:imgref="page4.xhtml#xywh=41,12,449,326">
+      <par epub:type="description">
+        <text src="page4.xhtml#page4-panel1-description"/>
+        <audio src="audio/page4-panel1-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:05.424"/>
+      </par>
+      <par epub:type="balloon">
+        <text src="page4.xhtml#page4-panel1-bubble"/>
+        <audio src="audio/page4-panel1-bubble.mp3" clipBegin="0:00:00.000" clipEnd="0:00:02.544"/>
+      </par>
+    </seq>
+    <seq epub:type="panel" epub:textref="page4.xhtml#page4-panel2" epub:imgref="page4.xhtml#xywh=503,12,449,326">
+      <par epub:type="description">
+        <text src="page4.xhtml#page4-panel2-description"/>
+        <audio src="audio/page4-panel2-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:04.104"/>
+      </par>
+    </seq>
+    <seq epub:type="panel" epub:textref="page4.xhtml#page4-panel3" epub:imgref="page4.xhtml#xywh=41,367,910,395">
+      <par epub:type="description">
+        <text src="page4.xhtml#page4-panel3-description"/>
+        <audio src="audio/page4-panel3-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:11.136"/>
+      </par>
+      <par epub:type="balloon">
+        <text src="page4.xhtml#page4-panel3-bubble"/>
+        <audio src="audio/page4-panel3-bubble.mp3" clipBegin="0:00:00.000" clipEnd="0:00:07.968"/>
+      </par>
+    </seq>
+    <seq epub:type="panel" epub:textref="page4.xhtml#page4-panel4" epub:imgref="page4.xhtml#xywh=41,787,910,546">
+      <par epub:type="description">
+        <text src="page4.xhtml#page4-panel4-description"/>
+        <audio src="audio/page4-panel4-description.mp3" clipBegin="0:00:00.000" clipEnd="0:00:11.448"/>
+      </par>
+      <par epub:type="balloon">
+        <text src="page4.xhtml#page4-panel4-bubble1"/>
+        <audio src="audio/page4-panel4-bubble1.mp3" clipBegin="0:00:00.000" clipEnd="0:00:04.848"/>
+      </par>
+      <par epub:type="balloon">
+        <text src="page4.xhtml#page4-panel4-bubble2"/>
+        <audio src="audio/page4-panel4-bubble2.mp3" clipBegin="0:00:00.000" clipEnd="0:00:05.088"/>
+      </par>
+    </seq>
+  </body>
+</smil>
